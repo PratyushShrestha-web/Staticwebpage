@@ -1,0 +1,87 @@
+html{
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";
+}
+
+
+
+body{
+    background-color: rgb(25, 25, 25);
+    padding-left: 200px;
+    
+}
+
+.head{
+    color: aliceblue;
+   text-align: left;
+   padding-left: 190px;
+    margin: 0px 0px 16px;
+    margin-top: 30px;
+     
+}
+.top{
+  font-size: 50px;
+  margin-top: 20px;
+}
+.nav {
+    padding-left: 450px;
+    font-size: 20px;
+    
+}
+.nav a{
+ text-decoration: none;
+    color: gray;
+    padding-left: 30px;
+
+}
+.nav a:hover{
+    color: aliceblue;
+}
+.logo a{
+    text-decoration: none;
+    color: gray;
+    padding-left: 180px;
+}
+.logo a:hover{
+    color: aliceblue;
+}
+h1{
+    font-size: 128px;
+    margin: 0px 0px 16px;
+    
+    }
+.belowtext{
+    
+    font-size: 20px;
+    color: gray;
+    
+}
+.bdy{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: gray;
+    font-size: 24px;
+    margin-bottom: 24px;
+    
+   
+}
+.d1 a, .d2 a, .d3 a{
+    text-decoration: none;
+    color: aliceblue;
+    padding-left: 190px;
+}
+.date{
+    padding-right: 380px;
+    font-size: 18px;
+
+}
+
+
+.date:hover{
+    color: aliceblue;
+}
+.end{
+    color: gray;
+    padding-left: 460px;
+    
+}
